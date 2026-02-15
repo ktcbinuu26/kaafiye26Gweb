@@ -1,0 +1,66 @@
+p{
+    border-style: dashed;
+    color: red;
+    border-color: green yellow red blue;
+}
+
+
+/*       */
+#h1{
+   /* background-color: blue; */
+   /* font-size: 200px; */
+    border-style: solid;
+}
+
+h2{
+    color:  #ffffff;
+}
+
+
+body{
+   /* background-color: rgb(148, 148, 217); */
+   background-image: url("ktclogo.jpeg");
+   background-size: 80px 50px;
+   background-repeat: no-repeat;
+   background-position-x:  44px;
+   background-position-y: 190px;
+   background-attachment: fixed;
+
+}
+
+
+#ktc1{
+    border-style: groove;
+    border-color: blue;
+}
+
+
+#k1{
+    border-top-style: solid;
+    border-right-style: dashed;
+    border-bottom-style:  solid;
+    border-left-style: groove;
+}
+
+#k2{
+    border-style: solid groove dashed dotted;
+    border-radius: 40px;
+    border-width: 10px;
+}
+
+#k3{
+    border: solid 3px red;
+}
+
+#p{
+     color: blue;
+
+}
+
+#m{
+    text-align: center;
+}
+
+div{
+    font-size: 200px;
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        @media print{
+             h1{
+                font-size: 100px;
+                text-decoration: underline;
+             }
+
+        }
+    </style>
+</head>
+<body>
+        <p id="k3"></p>
+    <button onclick="change()"> bedel </button>
+
+    <hr>
+
+    <p id="k1"></p>
+    <p id="k2"></p>
+
+
+
+
+    <h1>  geedi </h1>
+    <p id="pp">  </p>
+
+    <button onclick="window.print()"> print </button>
+
+   <p id="k4"></p>
+
+   <button onclick="raadi()">  raadi </button>
+
+
+
+    <button onclick="showpopup()"> show </button>
+    <button  onclick="allinone()">  show name  </button>
+    <button onclick="diiwanka()"> diiwanka </button>
+
+<script>
+
+         function diiwanka(){
+            let  di1 = prompt("fadlan gali macagaaga");
+            let  di2 = prompt("fadlan gali tellka");
+            let   wa = "xaliimo";
+            let   wa2 = "1234567";
+
+            if(di1 ===  wa && di2 === wa2){
+            
+                alert("waa qaldantahay");
+ 
+            }else{
+                 alert("welcome," + di1 + di2);
+            }
+         }
+
+
+    function allinone(){
+      let nn1 = prompt("macaga gasho");
+
+      if(nn1 === "xaliimo"){
+         alert("welcome");
+      }else{
+         alert("waa qaldantahay"+nn1);
+      }
+    }
+
+
+  
+
+
+ function showpopup(){
+   let as = confirm("daahir miyaa");
+
+   if(as)
+   {
+      alert("welcome daadir");
+
+   }else{
+      alert("not daahir");
+   }
+
+
+ }
+
+
+
+  let  da = 15;
+  if(da > 20){
+   // alert("good age");
+
+  }else if(da == 20){
+    //alert("your age 20");
+  }else{
+    //alert("iskalaaaaaabo");
+  }
+
+
+
+
+
+      let  numbers = 8;
+       
+        if(numbers == 1){
+           // alert("Number 1");
+           window.location.href = "ktc7.html";
+        }else{
+            //alert("number not 1");
+        }
+
+       
+
+     let d =   new Date();
+     document.getElementById("k4").innerHTML = d.getFullYear();
+
+        let geedi1 = [9,8,4,2,1];
+         document.getElementById("k3").innerHTML = geedi1;
+
+         function change(){
+
+            document.getElementById("k3").innerHTML = geedi1.sort();
+
+         }
+
+
+
+
+
+      let  t1 = "xaliimo";
+      let  t2 = "ruweydo";
+      let   t3 =  t1 + " " + t2;
+      // alert(t3); 
+
+      let a = 7;
+      let b = 2;
+      let c = a+b;
+
+      document.write(c,"<br>");
+
+    let xaliimo = 20;
+    document.write(xaliimo);
+
+    document.getElementById("pp").innerHTML =  6 + 9;
+
+    document.write("Geedi<br>");
+    document.write(2+3);
+
+   // window.alert("daahir");
+    //alert(5+5);
+    //alert("xaliimo");
+    //alert("Maxamed");
+    console.log("ruweydo");
+
+
+
+    let kaafiye =  ["ktc","maxamed","faarax","axmed"];
+    document.getElementById("k1").innerHTML = kaafiye;
+    document.getElementById("k2").innerHTML = kaafiye.sort();
+
+
+    let mm = "anas";
+    document.write("<br>",mm.length);
+    document.write("<br>",mm.charAt(0));
+    document.write("<br>",mm.toUpperCase());
+
+
+    function raadi(){
+      let   ra = "kaafiye geedi xasan";
+
+     //  alert(ra.includes("xasanmm"));
+        // alert(ra.startsWith("xasan"));
+        // alert(ra.replace("k","bbbbb"));
+        // console.log(ra).concat("kaafiye")
+       alert(ra.concat("9999"));
+     
+    }
+
+    let  bb1 = "mucaad "
+    let bb2 =  "muuuumino ";
+
+    document.write(bb1.trim());
+    document.write(bb2);
+
+    document.write(bb1.repeat(200));
+
+</script>
+
+    
+</body>
+</html>
